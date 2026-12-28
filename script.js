@@ -14,7 +14,7 @@
       try {
         if (navigator.share && window.isSecureContext) {
           await navigator.share({
-            title: "MagnaAlmaMater — Cosmic Hub",
+            title: "CosmicTraining — Cosmic Hub",
             url,
           });
           return;
